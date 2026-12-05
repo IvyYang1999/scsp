@@ -475,7 +475,7 @@ SCSP is the missing layer: a protocol that lets the agent's output become a port
 
 ## Support
 
-Ask questions or share feedback in the [SCSP Discord community](https://discord.gg/Vy5B5RDQec).
+Ask questions or share feedback in the [SCSP Discord community](https://discord.gg/Vy5B5RDQec) or [Telegram group](https://t.me/+UdjnTf6Tstg4ZGM1).
 
 ## License
 
